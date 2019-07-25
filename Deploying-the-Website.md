@@ -4,7 +4,7 @@
 `git remote add upstream git@github.com:h5bp/Front-end-Developer-Interview-Questions.git`
 
 ### Step 2
-Installed all dependencies:
+Install all dependencies:
 
 `npm i`
 
